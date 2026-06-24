@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "mining-news-mcp": {
+      "command": "C:/Users/27116/.conda/envs/mining/python.exe",
+      "args": ["-m", "src.mining_news_mcp.server"],
+      "cwd": "D:\\面试题2\\mining-daily-agent",
+      "env": {
+        "DATA_SOURCE": "mock",
+        "LOG_LEVEL": "ERROR",
+        "MCP_TRANSPORT": "stdio"
+      }
+    },
+    "mineral-pdf-mcp": {
+      "command": "C:/Users/27116/.conda/envs/mining/python.exe",
+      "args": ["-m", "src.mineral_pdf_mcp.server"],
+      "cwd": "D:\\面试题2\\mining-daily-agent",
+      "env": {
+        "DATA_SOURCE": "mock",
+        "LOG_LEVEL": "ERROR",
+        "MCP_TRANSPORT": "stdio"
+      }
+    },
+    "lme-price-mcp": {
+      "command": "C:/Users/27116/.conda/envs/mining/python.exe",
+      "args": ["-m", "src.lme_price_mcp.server"],
+      "cwd": "D:\\面试题2\\mining-daily-agent",
+      "env": {
+        "DATA_SOURCE": "mock",
+        "LOG_LEVEL": "ERROR",
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}

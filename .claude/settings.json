@@ -1,0 +1,34 @@
+man{
+  "model": "claude-sonnet-4-20250514",
+  "contextWindow": 200000,
+  "permissions": {
+    "allowedTools": ["Read", "Write", "Edit", "Bash", "Grep", "Glob", "WebFetch", "WebSearch"],
+    "deniedOperations": ["file-delete-without-confirmation", "force-push", "git-reset-hard"],
+    "networkAccess": "restricted",
+    "allowedDomains": ["github.com", "pypi.org", "hub.docker.com", "mining.com", "spglobal.com", "reuters.com", "lme.com"]
+  },
+  "defaults": {
+    "outputFormat": "markdown",
+    "language": "zh-CN",
+    "codeStyle": "python-typing",
+    "commitStyle": "<type>(<scope>): <message>"
+  },
+  "hooks": {
+    "preCommit": ".claude/hooks/pre-commit.py"
+  },
+  "skills": {
+    "codeReview": ".claude/skills/code-review/SKILL.md",
+    "addMCPTool": ".claude/skills/add-mcp-tool/SKILL.md",
+    "release": ".claude/skills/release/SKILL.md"
+  },
+  "context": {
+    "moduleIndex": {
+      "mining-news-mcp": "src/mining_news_mcp/CLAUDE.md",
+      "mineral-pdf-mcp": "src/mineral_pdf_mcp/CLAUDE.md",
+      "lme-price-mcp": "src/lme_price_mcp/CLAUDE.md",
+      "agent": "src/agent/CLAUDE.md"
+    },
+    "architecture": "docs/architecture.md",
+    "decisions": "docs/decisions/"
+  }
+}

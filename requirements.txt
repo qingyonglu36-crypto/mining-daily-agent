@@ -1,0 +1,39 @@
+# ============================================================
+# 矿权日报 Agent — Python 依赖
+# Python ≥ 3.11 | 版本锁定: pyproject.toml (宽松) / requirements.txt (精确)
+# ============================================================
+
+# --- MCP 框架 ---
+fastmcp>=2.0,<3.0
+
+# --- Agent 编排 ---
+langgraph>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-openai>=1.0,<2.0
+
+# --- HTTP / 服务 ---
+httpx>=0.27,<1.0
+uvicorn>=0.48,<1.0
+fastapi>=0.115
+
+# --- PDF 解析 ---
+pdfplumber>=0.11,<1.0
+pdfminer.six>=2024
+
+# --- HTML 解析 ---
+beautifulsoup4>=4.12,<5.0
+lxml>=5.0,<6.0
+
+# --- 数据处理 ---
+numpy>=1.26,<2.0
+
+# --- 配置管理 ---
+pydantic>=2.0,<3.0
+python-dotenv>=1.0,<2.0
+
+# --- 开发工具 ---
+pytest>=7.0,<9.0
+pytest-asyncio>=0.24
+pytest-mock>=3.14
+ruff>=0.9,<1.0
+mypy>=1.0,<2.0

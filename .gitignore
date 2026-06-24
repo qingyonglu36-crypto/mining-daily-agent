@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 环境变量
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 类型检查
+.mypy_cache/
+
+# 日志
+*.log
+
+# Playwright (由 playwright-cli 生成)
+.playwright-cli/
+
+# Docker
+.dockerignore
+
+# 生成的日报文件
+brief_*.md
+
+# Docker 构建产物
+*.tar
